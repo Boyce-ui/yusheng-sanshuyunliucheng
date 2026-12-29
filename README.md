@@ -23,7 +23,7 @@
 - macOS / Linux：`~/.workbuddy/skills/yusheng-sanshuyunliucheng`
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/yusheng-sanshuyunliucheng.git \
+git clone https://github.com/Boyce-ui/yusheng-sanshuyunliucheng.git \
   ~/.workbuddy/skills/yusheng-sanshuyunliucheng
 ```
 
