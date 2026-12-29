@@ -1,6 +1,6 @@
 # yusheng-sanshuyunliucheng
 
-三黍生物云平台（[sanshubio.com](https://www.sanshubio.com)）转录组「一键重分析」流程自动化技能，供 WorkBuddy 使用。
+三黍生物云平台（[sanshubio.com](https://www.sanshubio.com)）「一键重分析」流程自动化技能，供 WorkBuddy 使用。
 
 ## 这个技能能做什么
 
