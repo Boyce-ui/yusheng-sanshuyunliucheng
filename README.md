@@ -53,8 +53,11 @@ yusheng-sanshuyunliucheng/
 ├── SKILL.md                 # 主流程与规则（技能入口）
 ├── references/
 │   └── ui-map.md            # 页面坐标 / DOM 结构 / 下拉顺序 / 踩坑速查
+├── CHANGELOG.md             # 版本记录（v1.0.0 / v1.1.0 / ... 各版本改了什么）
 └── README.md
 ```
+
+当前版本：**v1.3.0**（历史版本见 `CHANGELOG.md`、GitHub 的 `Tags` / `Releases`，旧版本永久保留可下载/回退）
 
 ## 更新维护
 
@@ -70,6 +73,15 @@ yusheng-sanshuyunliucheng/
   git add -A && git commit -m "update: 描述改动"
   git push
   ```
+- 发新版本（每次功能/规则更新都发一个版本，旧版本保留不变）：
+  1. 在 `CHANGELOG.md` 顶部按倒序加入新版本条目（如 `## v1.4.0`）。
+  2. 更新本 README 的「当前版本」行。
+  3. 提交后打标签并推送标签：
+     ```bash
+     git tag -a v1.4.0 -m "v1.4.0: 简述改动"
+     git push origin main --tags
+     ```
+  4. 在 GitHub 网页 `Releases` → `Draft a new release` → 选刚推的 tag → 填标题/说明 → `Publish release`（每个版本会自动生成源码 zip 与安装说明页）。
 
 ## 注意
 
